@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="nav-wrapper">
+            <div class="nav">
+                <div class="icon">
+                    <img src="../icons/sunrise.png" alt="icon">
+                    Weather Now
+                </div>
+                <div class="search">
+                    <input type="search" id="search" placeholder="Search City...">
+                </div>
+                <div class="city-name"><span></span></div>
+            </div>
+        </div>
+
+        <div class="weather-now-wrapper">
+            <div class="today-wrapper">
+                <span id="today-date"></span> 
+            </div>
+
+            <div class="now-temperature"></div>
+
+            <div class="now-weather-img">
+                <img id="weather-icon" alt="Weather icon">
+                <span id="weather-text"></span>
+            </div>
+
+            <div class="details-wrapper">
+                <div class="wind">
+                    <img src="../icons/wind.png" alt="wind">
+                    <span class="label">Wind</span>
+                    <span class="value"></span>
+                </div>
+
+                <div class="humidity">
+                    <img src="../icons/humidity.png" alt="humidity">
+                    <span class="label">Humidity</span>
+                    <span class="value"></span>
+                </div>
+
+                <div class="feels-like">
+                    <img src="../icons/icons8-thermometer-50.png" alt="feels-like">
+                    <span class="label">Feels Like</span>
+                    <span class="value"></span>
+                </div>
+
+                <div class="rain">
+                    <img src="../icons/icons8-rain-50.png" alt="rain">
+                    <span class="label">Rain</span>
+                    <span class="value"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hourly-forecast-wrapper">
+            <h3>24-Hour Forecast</h3>
+            <div class="hourly-cards"></div>
+        </div>
+
+        <div class="daily-forecast-wrapper">
+            <h3>5-Day Forecast</h3>
+            <div class="daily-cards"></div>
+        </div>
+    </div>
+
+    <script src="../javascript/script.js"></script>
+</body>
+</html>
